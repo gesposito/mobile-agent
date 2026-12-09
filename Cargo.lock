@@ -1154,7 +1154,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "clap",
  "mobile-agent-wire",
@@ -1164,7 +1164,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-android"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "criterion",
  "jpeg-encoder",
@@ -1182,7 +1182,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-bench"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "clap",
  "idevice",
@@ -1194,7 +1194,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-daemon"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "base64 0.23.1",
  "criterion",
@@ -1212,7 +1212,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-ios"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "idevice",
  "libc",
@@ -1228,7 +1228,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-ios-runner"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "libc",
  "mobile-agent-protocol",
@@ -1238,7 +1238,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-mcp"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "base64 0.23.1",
  "clap",
@@ -1252,7 +1252,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-mirror"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "criterion",
  "mobile-agent-protocol",
@@ -1261,7 +1261,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-protocol"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "criterion",
  "minicbor",
@@ -1269,7 +1269,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-simulator"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "block2",
  "criterion",
@@ -1288,7 +1288,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-simulator-reader"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "libc",
  "mobile-agent-protocol",
@@ -1298,7 +1298,7 @@ dependencies = [
 
 [[package]]
 name = "mobile-agent-wire"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "mobile-agent-wire",
  "schemars",

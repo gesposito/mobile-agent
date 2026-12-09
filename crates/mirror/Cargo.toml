@@ -18,7 +18,7 @@ name = "mirror"
 bench = false
 
 [dependencies]
-mobile-agent-protocol = { version = "0.1.0-alpha.1", path = "../protocol" }
+mobile-agent-protocol = { version = "0.1.0-alpha.2", path = "../protocol" }
 
 [dev-dependencies]
 criterion = { version = "0.8.2", default-features = false }

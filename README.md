@@ -46,7 +46,7 @@ Codex's, Claude Desktop's and Cursor's entries are in Agent surfaces. On another
 With GitHub's CLI, `gh`, signed in:
 
 ```sh
-version=0.1.0-alpha.1
+version=0.1.0-alpha.2
 target=aarch64-apple-darwin                # or x86_64-unknown-linux-gnu, aarch64-unknown-linux-gnu
 name="mobile-agent-$version-$target"
 gh release download "v$version" -R gesposito/mobile-agent -p "$name.tar.gz" -p "$name.tar.gz.sha256"
@@ -57,7 +57,7 @@ tar -xzf "$name.tar.gz"
 mkdir -p ~/.local/bin
 cp "$name/mobile-agent" "$name/mobile-agent-daemon" "$name/mobile-agent-mcp" ~/.local/bin/
 export PATH="$HOME/.local/bin:$PATH"       # and in the shell's profile; the CLI starts the daemon it finds beside itself
-mobile-agent --version                     # mobile-agent 0.1.0-alpha.1 (<the commit's first 12 digits>)
+mobile-agent --version                     # mobile-agent 0.1.0-alpha.2 (<the commit's first 12 digits>)
 ```
 
 - `gh release verify "v$version" -R gesposito/mobile-agent` checks that the release is immutable and carries its attestation, and `gh release verify-asset "v$version" "$name.tar.gz" -R gesposito/mobile-agent` that the tarball is the one it holds. `gh attestation verify` also takes each binary, and `--signer-workflow gesposito/mobile-agent/.github/workflows/release.yml` and `--source-digest <commit>` narrow who signed it.
@@ -65,7 +65,7 @@ mobile-agent --version                     # mobile-agent 0.1.0-alpha.1 (<the co
 - On the Mac, the Simulator and iPhone drivers need Xcode 26 or 27, selected with `xcode-select`, with an iOS Simulator runtime (Supported platforms); the Mac's binaries are built on GitHub's `xcode-27` image, with its Xcode 27, and the daemon carries the Simulator reader and the Android agent. A physical iPhone also needs the runner, built and signed for a development team from a checkout of the same version and named by an absolute path in `MOBILE_AGENT_IOS_RUNNER_APP` (Quick start; `agent-ios/README.md`). Android needs the SDK's `platform-tools` (Quick start).
 - Linux hosts drive Android only: the Simulator and iPhone drivers are stubs there (Supported platforms).
 
-**crates.io.** `cargo install mobile-agent@0.1.0-alpha.1 mobile-agent-daemon@0.1.0-alpha.1 mobile-agent-mcp@0.1.0-alpha.1` builds the three from their packages, each version named, since Cargo picks a pre-release only when its version is named; the packages lack the Android agent, the Simulator reader and the checkout's libjpeg-turbo settings (Crates).
+**crates.io.** `cargo install mobile-agent@0.1.0-alpha.2 mobile-agent-daemon@0.1.0-alpha.2 mobile-agent-mcp@0.1.0-alpha.2` builds the three from their packages, each version named, since Cargo picks a pre-release only when its version is named; the packages lack the Android agent, the Simulator reader and the checkout's libjpeg-turbo settings (Crates).
 
 ## Build
 
