@@ -415,7 +415,7 @@ jobs:
         # npm's trusted publishing needs npm 11.5.1 or newer, which Ubuntu 24.04's default Node, 22,
         # lacks, and the packages are packed with the npm that publishes them. setup-node takes
         # 24.22.1 from the image's tool cache, or else from GitHub's actions/node-versions. No cache.
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24.22.1
           package-manager-cache: false
@@ -491,7 +491,7 @@ jobs:
     steps:
       - name: Install Node 24.22.1, whose npm is 11.19.1
         # As in the npm-package job. No cache.
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24.22.1
           package-manager-cache: false
